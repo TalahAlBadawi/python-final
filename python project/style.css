@@ -1,0 +1,45 @@
+.btn, button {
+    background-color: #EEA3A0;
+    color: rgba(0, 0, 0, 0.637);
+    border: none;
+}
+.btn, button:hover {
+    background-color: #EEA3A0;
+    color: #000000;
+}
+
+
+
+container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+  
+h1, h2 {
+    color: #413333;
+}
+
+p {
+    color: #241b1b;
+}
+img {
+     border: 2px solid #EEA3A0;
+}
+
+   .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+
+}
+
+
+h1, h2 {
+    text-align: center;
+}
+
+
+card:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
